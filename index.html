@@ -3,29 +3,54 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Goetia: Idle Summoner</title>
-<meta name="description" content="Goetia: Idle Summoner, un juego idle en pixel art sobre los 72 demonios del Ars Goetia.">
+<title>matiasgravantedev — juegos</title>
+<meta name="description" content="Juegos para Android de matiasgravantedev.">
 <style>
-  :root { --bg: #120b0f; --ink: #e9dcc3; --gold: #c99a52; --red: #e05a5a; --line: #4a2b30; }
+  :root { --bg: #120b0f; --ink: #e9dcc3; --gold: #c99a52; --red: #e05a5a; --line: #4a2b30; --muted: #a8988a; }
   body { margin: 0; background: var(--bg); color: var(--ink); font-family: Georgia, serif; line-height: 1.55; }
-  main { max-width: 640px; margin: 0 auto; padding: 48px 16px; text-align: center; }
-  img { width: 160px; height: 160px; border-radius: 28px; image-rendering: pixelated; box-shadow: 0 0 40px #8a1a1a55; }
-  h1 { color: var(--gold); margin: 24px 0 4px; }
-  p { margin: 12px 0; }
+  main { max-width: 640px; margin: 0 auto; padding: 48px 16px; }
+  h1 { color: var(--gold); margin: 0 0 4px; text-align: center; }
+  .sub { text-align: center; color: var(--muted); margin: 0 0 32px; }
+  .game { display: flex; gap: 20px; align-items: center; padding: 20px 0; border-top: 1px solid var(--line); }
+  .game img { width: 96px; height: 96px; flex: none; border-radius: 20px; image-rendering: pixelated; }
+  .game h2 { margin: 0; font-size: 1.25em; color: var(--gold); }
+  .game p { margin: 6px 0; }
+  .links a { margin-right: 14px; white-space: nowrap; }
   a { color: var(--red); }
-  nav { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--line); }
-  nav a { margin: 0 10px; }
+  footer { margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--line); text-align: center; }
 </style>
 </head>
 <body>
 <main>
-  <img src="icono.png" alt="Ícono de Goetia: Idle Summoner">
-  <h1>Goetia: Idle Summoner</h1>
-  <p>Invocá a los 72 demonios de la Goetia, trazá sus sellos y pactá por más poder. Un idle oscuro en pixel art para Android.</p>
-  <nav>
-    <a href="https://matiasgravantedev.github.io/goetia-legal/privacidad.html">Política de privacidad</a>
+  <h1>matiasgravantedev</h1>
+  <p class="sub">Juegos para Android · Android games</p>
+
+  <section class="game">
+    <img src="icono.png" alt="Ícono de Goetia: Idle Summoner">
+    <div>
+      <h2>Goetia: Idle Summoner</h2>
+      <p>Invocá a los 72 demonios de la Goetia, trazá sus sellos y pactá por más poder. Un idle oscuro en pixel art.</p>
+      <p class="links">
+        <a href="https://play.google.com/store/apps/details?id=com.goetia.idle">Google Play</a>
+        <a href="goetia-legal/inicio.html">Página del juego</a>
+      </p>
+    </div>
+  </section>
+
+  <section class="game">
+    <img src="sanctorum.png" alt="Ícono de Sanctorum">
+    <div>
+      <h2>Sanctorum: Santos Católicos</h2>
+      <p>Los santos de la Iglesia, sus fiestas y la Leyenda Dorada, en pixel art. Próximamente.</p>
+      <p class="links">
+        <a href="sanctorum-legal/">Privacidad y condiciones</a>
+      </p>
+    </div>
+  </section>
+
+  <footer>
     <a href="mailto:matiasgravantedev@gmail.com">Contacto</a>
-  </nav>
+  </footer>
 </main>
 </body>
 </html>
